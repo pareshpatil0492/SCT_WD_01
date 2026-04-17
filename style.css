@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f9f9f9;
+}
+
+
+/* HEADER */
+
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #1e3c72, #8B0000);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.main-title {
+    font-size: 42px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.subtitle {
+    margin-top: 12px;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+
+/* NAVBAR */
+
+nav {
+    background: #B22222;
+    text-align: center;
+    padding: 12px;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+
+/* SECTIONS */
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+
+/* SECTION BOX */
+
+.section-box {
+    background: white;
+    margin: 15px auto;
+    max-width: 500px;
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+
+/* LARGE BOX STYLE */
+
+.large-box {
+    max-width: 750px;
+    padding: 35px;
+    font-size: 18px;
+    text-align: left;
+}
+
+
+/* UL Styling */
+
+.large-box ul {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+
+/* ZOOM EFFECT */
+
+.section-box.active {
+    transform: scale(1.08);
+    border: 2px solid #8B0000;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+/* FORM */
+
+form input,
+form textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    background: #8B0000;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#successMsg {
+    margin-top: 10px;
+    color: green;
+    font-weight: bold;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #8B0000;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
